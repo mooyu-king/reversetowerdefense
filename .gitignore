@@ -1,0 +1,12 @@
+.wrangler/
+node_modules/
+*.log
+.env
+.env.*
+.dev.vars*
+.npmrc
+*.pem
+*.key
+AGENTS.md
+HANDOFF.md
+PROJECT_NOTES.md

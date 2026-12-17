@@ -1,0 +1,22 @@
+{
+  "name": "Reverse Tower Defense Guide",
+  "short_name": "RTD Guide",
+  "description": "An independent guide to building squads, collecting notes and earning badges.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#f8fcff",
+  "background_color": "#f8fcff",
+  "icons": [
+    {
+      "src": "/reversetowerdefense-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/reversetowerdefense-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
